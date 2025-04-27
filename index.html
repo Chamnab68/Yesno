@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    
+    
+  </head>
+  <style>
+    .container {
+      width: 100%;
+      height: 100vh;
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+
+    #btn-yes,
+    #btn-no {
+      background: blue;
+      cursor: pointer;
+      color: white;
+      padding: 10px;
+      font-size: 24px;
+      border-radius: 10px;
+      border: 0;
+      position: absolute;
+      left: 45%;
+    }
+    #btn-no {
+      background-color: red;
+      left: 50%;
+    }
+    h1 {
+      font-size: 60px;
+    }
+    @media (max-width: 400px) {
+        #btn-no{
+            background-color: red;
+            left: 50%;
+        }
+        #btn-yes{
+            left: 35%;
+        }
+        h1{
+            font-size: 45px;
+        }
+        img{
+            width: 340px;
+        }
+        
+    }
+  </style>
+  <body>
+    <div class="container">
+      <div class="box">
+        <img src="https://i.pinimg.com/originals/3e/2c/fe/3e2cfee2eb4ed31f4325598ee53ece71.gif" alt="">
+        <h1>Do U Love me ?</h1>
+        
+        <button id="btn-yes">Yes</button>
+        
+        <button id="btn-no">No</button>
+      </div>
+    </div>
+  </body>
+  <script src="./script.js"></script>
+</html>
