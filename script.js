@@ -28,7 +28,7 @@ btnNo.onclick = () => {
   const allYesButtons = document.querySelectorAll("#btn-yes");
   allYesButtons.forEach((button) => {
     button.onclick = () => {
-      window.open("https://youtu.be/hs53RyJaJ0g?si=0MgUhDG6UPI1Nn3O", "_self");
+      window.open("https://www.youtube.com/watch?v=5SPzRfWHxo0", "_self");
     };
   });
 };
